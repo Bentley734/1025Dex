@@ -1,7 +1,7 @@
 {
   "id": "1025dex",
   "name": "1025Dex",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "api": 2,
   "entry": "main.lua",
   "profile": "content",
@@ -18,7 +18,7 @@
     "leafgreen",
     "emerald"
   ],
-  "game_version": ">=0.3.54 <0.4.0",
+  "game_version": ">=0.3.54",
   "category": "CONTENT",
   "priority": 300,
   "permissions": [

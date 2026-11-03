@@ -1006,7 +1006,7 @@ at the correct levels, and visible pools refresh when League completion changes.
 
 Each dungeon room caches its own special pool instead of sharing a parent's
 
-cache. Requires gen1recomp >=0.3.36 <0.4.0. Replace both mod folders and restart.
+cache. Requires gen1recomp >=0.3.36. Replace both mod folders and restart.
 
 
 
@@ -1196,3 +1196,5 @@ checks do not represent complete playthroughs or every species in live battles.
 
 1.5.4 also registers live geometry for native pictures first requested after their
 animation bake has finished, so cached previews and battles retain HD contacts.
+
+Compatibility patch 1.5.5: launcher requirement `>=0.3.54`. The previous launcher maximum is removed; game behavior is unchanged.
