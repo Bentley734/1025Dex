@@ -1,0 +1,11 @@
+*.png
+*.ogg
+*.wav
+*.nds
+*.gba
+*.gb
+*.gbc
+*.exe
+*.zip
+__pycache__/
+.work/

@@ -1,0 +1,21 @@
+1025Dex Black / White Sprite Importer for Windows (64-bit)
+
+1. Extract this ZIP. Double-click 1025Dex-BW-Importer.exe.
+2. Click Choose ROM and select your Pokemon Black or White .nds file.
+3. Check the suggested mods folder (the folder containing your 1025Dex mod).
+   If needed, click Choose folder to select it yourself.
+4. Click Import sprites and wait for Finished. You may cancel safely.
+5. Restart Gen1Recomp. Enable 1025Dex BW ROM Sprites (local).
+   Open 1025Dex settings and set SPRITE STYLE to BW ROM.
+
+Requires 1025Dex 1.2.17 or later and Gen1Recomp 0.3.54 or later.
+No Python installation or terminal commands are needed.
+The importer reads your ROM locally. No ROM or cartridge artwork is bundled.
+Your ROM is not uploaded, altered or copied into the generated mod.
+An existing BW sprite companion is never overwritten.
+Keep the companion beside 1025Dex so normal mod updates preserve it.
+Base National Dex 1-649 is imported. Black/White 2 is not supported.
+Missing species/forms retain 1025Dex's existing artwork.
+
+The source folder contains the independently written GUI/importer source.
+Third-party runtime licenses are included in licenses.
